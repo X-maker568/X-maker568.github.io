@@ -3,7 +3,7 @@ window.SITE_LINKS = {
   portrait: "",
   arxiv_moe: "",
   github_profile: "https://github.com/X-maker568",
-  email: "",
+  email: "mailto:hzk090608@outlook.com",
   repo_scheduler: "",
   repo_cluster: "",
   repo_gpt2: "https://github.com/X-maker568/oi-to-gpt2",
