@@ -1,0 +1,628 @@
+/* Zekai Huang — Personal Website */
+
+:root {
+  --bg: #ffffff;
+  --surface: #f8f9fb;
+  --ink: #1a1c20;
+  --ink-secondary: #3f444d;
+  --muted: #666d78;
+  --border: #e5e7eb;
+  --border-strong: #cbd5e1;
+  --link: #1772d0;
+  --link-hover: #0f4c8a;
+  --badge-bg: #eef4fb;
+  --badge-ink: #17549a;
+  --code-bg: #f6f8fa;
+  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --bg: #111316;
+  --surface: #181b20;
+  --ink: #ebedf0;
+  --ink-secondary: #bfc5ce;
+  --muted: #8b949e;
+  --border: #262b33;
+  --border-strong: #3a414d;
+  --link: #6cb4ff;
+  --link-hover: #9cd0ff;
+  --badge-bg: #192638;
+  --badge-ink: #8bc2ff;
+  --code-bg: #16191e;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 15.5px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.62;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:not([href]) {
+  color: var(--muted);
+  cursor: default;
+  text-decoration: none;
+}
+
+a:not([href]):hover {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1.4rem 4.5rem;
+}
+
+/* Top Navigation */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  margin-bottom: 2.6rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.86rem;
+}
+
+.site-crumb {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-weight: 400;
+  transition: color 0.15s ease;
+}
+
+.nav-links a:hover {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  color: var(--muted);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.theme-btn:hover {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+/* Profile Header */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.2rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.hero.has-portrait {
+  grid-template-columns: 1fr 182px;
+}
+
+.name-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 0.45rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 2.55rem;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.zh-name {
+  font-family: "Songti SC", "Noto Serif SC", "STSong", Georgia, serif;
+  font-size: 1.18rem;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.affiliation {
+  margin: 0 0 1.2rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.affil-sep {
+  margin: 0 0.45rem;
+  color: var(--border-strong);
+}
+
+.affil-focus {
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+.bio p {
+  margin: 0 0 0.78rem;
+  color: var(--ink-secondary);
+}
+
+.bio p:last-child {
+  margin-bottom: 0;
+}
+
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.9rem;
+  margin-top: 1.15rem;
+  font-size: 0.88rem;
+}
+
+.quick-links a,
+.inline-links a,
+.inline-links button.link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  fill: currentColor;
+  opacity: 0.88;
+}
+
+.icon-stroke {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.88;
+}
+
+.sep {
+  color: var(--border-strong);
+  user-select: none;
+}
+
+.portrait-box {
+  display: none;
+}
+
+.hero.has-portrait .portrait-box {
+  display: block;
+}
+
+.portrait-box img {
+  display: block;
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: #ffffff;
+}
+
+/* Sections */
+section {
+  margin-bottom: 2.9rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.section-tag {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+/* Classic Academic Media Row (Left Photo + Right Text) */
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.entry-row {
+  display: grid;
+  grid-template-columns: 235px 1fr;
+  gap: 1.45rem;
+  align-items: start;
+  padding-bottom: 1.55rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.entry-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.entry-row.featured {
+  padding: 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.entry-media {
+  margin: 0;
+}
+
+.entry-media img {
+  display: block;
+  width: 100%;
+  height: 152px;
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px;
+  cursor: zoom-in;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.entry-media img.cover {
+  object-fit: cover;
+  padding: 0;
+}
+
+.entry-media img:hover {
+  border-color: var(--link);
+}
+
+.entry-media figcaption {
+  margin-top: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.entry-body h3 {
+  margin: 0 0 0.22rem;
+  font-size: 1.03rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.entry-meta {
+  margin: 0 0 0.45rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.entry-meta strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.venue-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  background: var(--badge-bg);
+  color: var(--badge-ink);
+  padding: 0.08rem 0.4rem;
+  border-radius: 3px;
+  margin-right: 0.35rem;
+  vertical-align: 1px;
+}
+
+.entry-desc {
+  margin: 0 0 0.6rem;
+  font-size: 0.915rem;
+  color: var(--ink-secondary);
+}
+
+/* Inline Academic Links Row */
+.inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.65rem;
+  font-size: 0.84rem;
+  font-family: var(--font-mono);
+}
+
+.inline-links a,
+.inline-links button.link-btn {
+  color: var(--link);
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.inline-links a:hover,
+.inline-links button.link-btn:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.inline-links .slash {
+  color: var(--border-strong);
+  user-select: none;
+}
+
+.policy-note {
+  margin: 0.35rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+/* Expandable BibTeX */
+.bibtex-drawer {
+  display: none;
+  margin-top: 0.75rem;
+  position: relative;
+}
+
+.bibtex-drawer.is-open {
+  display: block;
+}
+
+.bibtex-pre {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.5;
+  overflow-x: auto;
+  color: var(--ink);
+}
+
+.copy-btn {
+  position: absolute;
+  top: 0.45rem;
+  right: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.2rem 0.48rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  border-color: var(--link);
+  color: var(--link);
+}
+
+/* Honors List */
+.honors-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.honors-list li {
+  display: grid;
+  grid-template-columns: 5.8rem 1fr;
+  gap: 0.85rem;
+  padding: 0.48rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.91rem;
+}
+
+.honors-list li:last-child {
+  border-bottom: none;
+}
+
+.honor-date {
+  font-family: var(--font-mono);
+  font-size: 0.77rem;
+  color: var(--muted);
+  padding-top: 0.1rem;
+}
+
+.honor-detail {
+  color: var(--ink-secondary);
+}
+
+.honor-detail strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Photo Strip */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.05rem;
+}
+
+.photo-card {
+  margin: 0;
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: zoom-in;
+  transition: border-color 0.15s ease;
+}
+
+.photo-card img:hover {
+  border-color: var(--link);
+}
+
+.photo-card figcaption {
+  margin-top: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(15, 18, 24, 0.88);
+  padding: 1.5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  cursor: zoom-out;
+}
+
+.lightbox.is-open {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: min(1100px, 94vw);
+  max-height: 84vh;
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+.lightbox-cap {
+  color: #e2e8f0;
+  font-size: 0.84rem;
+  max-width: min(820px, 92vw);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .page {
+    padding: 1.4rem 1rem 3.2rem;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+    margin-bottom: 1.6rem;
+  }
+
+  .hero.has-portrait {
+    grid-template-columns: 1fr;
+  }
+
+  .affil-sep {
+    display: none;
+  }
+
+  .affil-focus {
+    display: block;
+    margin-top: 0.15rem;
+  }
+
+  .entry-row {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .entry-media img {
+    height: auto;
+    max-height: 230px;
+  }
+
+  .honors-list li {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+}

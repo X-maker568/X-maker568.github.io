@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zekai Huang</title>
+  <meta name="description" content="Zekai Huang — Distributed systems, network-flow scheduling for MoE inference, and shared campus computing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16">
+      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+    </symbol>
+    <symbol id="i-arxiv" viewBox="0 0 24 24">
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+      <polyline points="14 2 14 8 20 8"/>
+      <line x1="8" y1="13" x2="16" y2="13"/>
+      <line x1="8" y1="17" x2="13" y2="17"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <polyline points="22 6 12 13 2 6"/>
+    </symbol>
+    <symbol id="i-news" viewBox="0 0 24 24">
+      <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/>
+      <path d="M10 6h8"/>
+      <path d="M10 10h8"/>
+      <path d="M10 14h5"/>
+    </symbol>
+    <symbol id="i-theme" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none"/>
+    </symbol>
+  </svg>
+
+  <div class="page">
+    <header class="topbar">
+      <span class="site-crumb">~/zekai-huang</span>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#honors">Honors</a>
+        <a href="#photos">Photos</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light / dark theme">
+          <svg class="icon-stroke" aria-hidden="true"><use href="#i-theme"/></svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero has-portrait" id="hero-block">
+        <div>
+          <div class="name-row">
+            <h1>Zekai Huang</h1>
+            <span class="zh-name" lang="zh-Hans">黄泽凯</span>
+          </div>
+          <p class="affiliation">
+            Jiangsu Tianyi High School · Wuxi, China
+            <span class="affil-sep">/</span>
+            <span class="affil-focus">Distributed Systems &amp; AI Infrastructure</span>
+          </p>
+
+          <div class="bio">
+            <p>
+              I am a Computer Science Fellow in China's National Yingcai Program at <a href="https://dislab.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University DISLAB</a> (Mar–Dec 2026), mentored by <a href="https://cs.nju.edu.cn/qzz/" target="_blank" rel="noopener noreferrer">Prof. Zhuzhong Qian</a>.
+            </p>
+            <p>
+              <strong>Research interests:</strong> distributed systems, combinatorial scheduling, and AI infrastructure—in particular, how fault-tolerant coordination and exact network-flow algorithms can turn ordinary, resource-constrained hardware into reliable shared compute.
+            </p>
+          </div>
+
+          <div class="quick-links">
+            <a href="https://github.com/X-maker568" target="_blank" rel="noopener noreferrer" data-link-key="github_profile" data-live-label="GitHub">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span class="link-text">GitHub</span>
+            </a>
+            <span class="sep">/</span>
+            <a data-link-key="email" data-live-label="Email">
+              <svg class="icon-stroke" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span class="link-text">Email</span>
+            </a>
+          </div>
+        </div>
+        <div class="portrait-box" id="portrait-slot">
+          <img id="portrait-img" src="assets/portrait.jpg" alt="Portrait of Zekai Huang" />
+        </div>
+      </section>
+
+      <!-- Research -->
+      <section id="research">
+        <div class="section-heading">
+          <h2>Research</h2>
+          <span class="section-tag">Preprint · 2026</span>
+        </div>
+
+        <div class="entry-list">
+          <article class="entry-row featured" id="paper-preprint">
+            <figure class="entry-media">
+              <img
+                src="assets/fig_eval_throughput.png"
+                alt="Effective throughput and paired request durations comparing greedy versus exact scheduling on 8 lab CPUs"
+                data-caption="Fig. 8 (Paper p. 13): Effective throughput across prefill caps and 40 paired prompt durations at batch-8 on 8 Core i5-10500 school lab CPUs."
+              />
+              <figcaption>Paper Fig. 8</figcaption>
+            </figure>
+
+            <div class="entry-body">
+              <h3>Exact Replica Scheduling with Batched Replies for Mixture-of-Experts Inference</h3>
+              <p class="entry-meta">
+                <span class="venue-tag">Preprint</span>
+                <strong>Zekai Huang</strong> · Mentored by <a href="https://cs.nju.edu.cn/qzz/" target="_blank" rel="noopener noreferrer">Prof. Zhuzhong Qian</a> (<a href="https://dislab.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University DISLAB</a>)
+              </p>
+              <p class="entry-desc">
+                Proves that with batched worker replies, minimizing average wait time can still delay the slowest worker holding up a synchronous MoE layer by nearly 2x (tight 2 &minus; 1/<em>F</em> and &omega;<sub>0</sub>/2 bounds). Built a two-stage Max-Flow + Min-Cost-Flow scheduler optimizing (<em>T</em>, <em>W</em>, <em>S</em>): across 4,320 replayed states, every mean-optimal plan missed the earliest deadline in 2,396 cases; on 8 school lab CPUs (batch-8), exact scheduling cut P95 latency from 45.3s to 7.8s (greedy stayed faster at smaller caps).
+              </p>
+              <div class="inline-links">
+                <a data-link-key="arxiv_moe" data-live-label="arXiv">
+                  <svg class="icon-stroke" aria-hidden="true"><use href="#i-arxiv"/></svg>
+                  <span class="link-text">arXiv</span>
+                </a>
+                <span class="slash">/</span>
+                <a data-link-key="repo_scheduler" data-live-label="GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span class="link-text">GitHub</span>
+                </a>
+                <span class="slash">/</span>
+                <button class="link-btn" type="button" data-toggle="paper-bibtex" aria-expanded="false">BibTeX</button>
+              </div>
+
+              <div id="paper-bibtex" class="bibtex-drawer">
+                <button id="copy-bibtex" class="copy-btn" type="button">Copy</button>
+                <pre id="bibtex-content" class="bibtex-pre">@misc{huang2026exact,
+  title  = {Exact Replica Scheduling with Batched Replies for Mixture-of-Experts Inference},
+  author = {Zekai Huang},
+  year   = {2026},
+  note   = {National Yingcai Program Preprint, Jiangsu Tianyi High School \&amp; Nanjing University}
+}</pre>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects">
+        <div class="section-heading">
+          <h2>Projects</h2>
+          <span class="section-tag">Systems · ML · Hardware</span>
+        </div>
+
+        <div class="entry-list">
+          <article class="entry-row" id="proj-cluster">
+            <figure class="entry-media">
+              <img
+                src="assets/campus_supercomputer_lab.jpg"
+                class="cover"
+                alt="Running distributed terminal jobs across rows of desktop PCs in Tianyi High School's fifth-floor computer lab"
+                data-caption="Live distributed run on Tianyi High School's fifth-floor computer lab desktops (featured in official school report, Apr 2026)."
+              />
+              <figcaption>5th-floor lab cluster</figcaption>
+            </figure>
+
+            <div class="entry-body">
+              <h3>Campus Supercomputing Center &amp; Open-Access Compute Service</h3>
+              <p class="entry-meta"><strong>2025–2026</strong> · C++, Go, Raft, MapReduce · 7 Labs / 392 PCs</p>
+              <p class="entry-desc">
+                Networked seven non-GPU computer labs (392 desktop PCs) on Tianyi's fifth floor into a shared campus cluster. Linked the seven teacher PCs as Raft gateways so active runs automatically reroute whenever a lab is reclaimed for regular classes, paired with a topology-aware scheduler keeping heavy communication intra-room. Opened the cluster via MapReduce to <strong>5 campus STEM clubs (200+ members)</strong>, cutting the model-aircraft club's 3D airflow simulation to 10-minute CAD loops alongside 10 physics, astronomy, and meteorology workloads.
+              </p>
+              <div class="inline-links">
+                <a href="https://www.tyzx.com.cn/gjjy/jsfc2/content_15608" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon-stroke" aria-hidden="true"><use href="#i-news"/></svg>
+                  <span class="link-text">School Press</span>
+                </a>
+                <span class="slash">/</span>
+                <a data-link-key="repo_cluster" data-live-label="GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span class="link-text">GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry-row" id="proj-gpt2">
+            <figure class="entry-media">
+              <img
+                src="assets/gpt2_code_snippet.png"
+                class="cover"
+                alt="Raw C++ implementation of multi-head self-attention and KV-cache in GPT2/inference.h"
+                data-caption="Pure C++ multi-head self-attention and KV-cache inside GPT2/inference.h (zero external ML libraries)."
+              />
+              <figcaption>GPT2/inference.h</figcaption>
+            </figure>
+
+            <div class="entry-body">
+              <h3>Pure C++ GPT-2 Inference Engine (Zero ML Libraries)</h3>
+              <p class="entry-meta"><strong>2025</strong> · C++17 · 2,000+ Lines · 8 Modular Stages</p>
+              <p class="entry-desc">
+                Wrote a working GPT-2 transformer from scratch in 2,000+ raw C++ lines across eight coding stages (embeddings, LayerNorm, multi-head self-attention, KV-cache, GELU MLP, residual blocks) with zero external ML libraries. Hand-derived cross-entropy and attention gradients on graph paper, verified each module against hand-worked numerical examples, and ran live inference locally.
+              </p>
+              <div class="inline-links">
+                <a href="https://github.com/X-maker568/oi-to-gpt2" target="_blank" rel="noopener noreferrer" data-link-key="repo_gpt2" data-live-label="GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span class="link-text">GitHub</span>
+                </a>
+                <span class="slash">/</span>
+                <button class="link-btn" type="button" data-zoom-src="assets/gpt2_grad_notes.jpg" data-zoom-cap="Handwritten cross-entropy loss and softmax gradient derivation before coding in C++.">Notes</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry-row" id="proj-njulab">
+            <figure class="entry-media">
+              <img
+                src="assets/nju_vllm_handsketch.jpg"
+                class="cover"
+                alt="Handwritten architecture diagram of vLLM Qwen3-8B, Nanobot tool loop, and Feishu client"
+                data-caption="Handwritten system sketch from Nanjing University July 2026 practice week: Qwen3-8B via vLLM + Nanobot tool loop + Feishu bot."
+              />
+              <figcaption>vLLM + MCP sketch</figcaption>
+            </figure>
+
+            <div class="entry-body">
+              <h3>Nanjing Univ. Summer Lab: vLLM + MCP Campus Assistant</h3>
+              <p class="entry-meta"><strong>Jul 2026</strong> · Python, vLLM, Qwen3-8B, ReAct, MCP</p>
+              <p class="entry-desc">
+                Built during the July 2026 National Yingcai on-site practice week at Nanjing University. Studied the ReAct reasoning-and-tool-use paper, deployed Qwen3-8B through a local vLLM API server, and authored Model Context Protocol (MCP) tools enabling a Feishu (Lark) assistant to answer live schedule, dining, weather, and lab-manual queries.
+              </p>
+              <div class="inline-links">
+                <a data-link-key="repo_njulab" data-live-label="GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span class="link-text">GitHub</span>
+                </a>
+                <span class="slash">/</span>
+                <button class="link-btn" type="button" data-zoom-src="assets/nju_feishu_demo.jpg" data-zoom-cap="Live Feishu (Lark) bot query calling mcp_campus_query_schedule during Nanjing University July practice week.">Demo</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="entry-row" id="proj-mit">
+            <figure class="entry-media">
+              <img
+                src="assets/raft_threadpool_arch.svg"
+                alt="Systems progression from single-node C++ thread pool to MIT 6.5840 Raft and sharded KV labs to 7-lab campus cluster"
+                data-caption="Systems progression: C++ thread pool to MIT 6.5840 Go labs (MapReduce, Raft, Sharded KV) and 7-lab campus failover."
+              />
+              <figcaption>Concurrency &rarr; Raft</figcaption>
+            </figure>
+
+            <div class="entry-body">
+              <h3>MIT 6.5840 Distributed Systems &amp; C++ Multithreading</h3>
+              <p class="entry-meta"><strong>2025–2026</strong> · Go, C++ · MapReduce, Raft, Sharded KV Store</p>
+              <p class="entry-desc">
+                Built a custom C++ thread pool (mutexes, condition variables, move semantics) before self-studying MIT 6.5840 using public lectures and papers. Completed all five Go labs (MapReduce, Raft consensus, fault-tolerant &amp; sharded KV storage), passing every crash and network-split test suite and applying Raft directly to the 7-lab campus cluster.
+              </p>
+              <div class="inline-links">
+                <a data-link-key="repo_threadpool" data-live-label="GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span class="link-text">GitHub</span>
+                </a>
+              </div>
+              <p class="policy-note">MIT 6.5840 lab solutions are kept private per course academic-integrity policy.</p>
+            </div>
+          </article>
+
+          <article class="entry-row" id="proj-drone">
+            <figure class="entry-media">
+              <img
+                src="assets/drone_hardware.jpg"
+                class="cover"
+                alt="Hand-soldered quadcopter flight controller PCB, motor wiring harnesses, and carbon-fiber frame arms"
+                data-caption="Quadcopter flight controller PCB and wiring harness assembled and soldered for PID/LQR stabilization and EKF sensor fusion."
+              />
+              <figcaption>Flight controller PCB</figcaption>
+            </figure>
+
+            <div class="entry-body">
+              <h3>Raspberry Pi Drone Flight Control System</h3>
+              <p class="entry-meta"><strong>2024–2025</strong> · Raspberry Pi, Embedded C/C++, PID/LQR, EKF</p>
+              <p class="entry-desc">
+                Hand-soldered a 4-motor quadcopter airframe, power distribution, and flight control boards around a Raspberry Pi. Implemented PID/LQR attitude stabilization, extended Kalman filter sensor fusion, and smooth trajectory tracking in C/C++, then wired and test-flew by remote control.
+              </p>
+              <div class="inline-links">
+                <a data-link-key="repo_drone" data-live-label="GitHub">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  <span class="link-text">GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Honors -->
+      <section id="honors">
+        <div class="section-heading">
+          <h2>Honors</h2>
+          <span class="section-tag">2025–2026</span>
+        </div>
+
+        <ul class="honors-list">
+          <li>
+            <span class="honor-date">Dec 2026</span>
+            <span class="honor-detail"><strong>National Yingcai Program (Computer Science) — Final Outstanding Student</strong> (Top 3% of provincial nominees)</span>
+          </li>
+          <li>
+            <span class="honor-date">Feb 2026</span>
+            <span class="honor-detail"><strong>USA Computing Olympiad (USACO)</strong> — Gold Division (933/1000 in Silver)</span>
+          </li>
+          <li>
+            <span class="honor-date">Nov 2025</span>
+            <span class="honor-detail"><strong>CCF NOIP (Jiangsu Province)</strong> — Second Prize</span>
+          </li>
+          <li>
+            <span class="honor-date">Nov 2025</span>
+            <span class="honor-detail"><strong>CCF CSP-S (Senior Informatics Qualifier)</strong> — First Prize (Top 20% Natl. Round 2)</span>
+          </li>
+          <li>
+            <span class="honor-date">Nov 2025</span>
+            <span class="honor-detail"><strong>COMAP HiMCM</strong> — Honorable Mention</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Photos -->
+      <section id="photos">
+        <div class="section-heading">
+          <h2>Photos</h2>
+          <span class="section-tag">Track · Soccer · Lab</span>
+        </div>
+
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <img
+              src="assets/track_running.jpg"
+              alt="Zekai Huang racing on an outdoor running track"
+              data-caption="Track &amp; Field — campus 400m/1500m champion and Wuxi City Games finalist (1500m 4:37.57, 800m 2:11.64)."
+            />
+            <figcaption>Track &amp; Field · 1500m &amp; 400m</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img
+              src="assets/soccer_match.jpg"
+              alt="Zekai Huang striking a soccer ball on the campus turf field"
+              data-caption="Varsity soccer forward — four seasons across middle and high school."
+            />
+            <figcaption>Varsity Soccer</figcaption>
+          </figure>
+
+          <figure class="photo-card">
+            <img
+              src="assets/nju_lab.jpg"
+              alt="State Key Laboratory for Novel Software Technology at Nanjing University"
+              data-caption="State Key Laboratory for Novel Software Technology, Nanjing University (National Yingcai Program, 2026)."
+            />
+            <figcaption>Nanjing Univ. · State Key Lab</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-label="Enlarged image preview"></div>
+
+  <script src="site-links.js"></script>
+</body>
+</html>
