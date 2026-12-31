@@ -1,7 +1,7 @@
 /* External links & lightweight UI interactions */
 window.SITE_LINKS = {
   portrait: "",
-  arxiv_moe: "",
+  paper_moe: "papers/moe_scheduling.pdf",
   github_profile: "https://github.com/X-maker568",
   email: "mailto:hzk090608@outlook.com",
   repo_scheduler: "",

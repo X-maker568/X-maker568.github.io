@@ -16,7 +16,7 @@
     <symbol id="i-github" viewBox="0 0 16 16">
       <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
     </symbol>
-    <symbol id="i-arxiv" viewBox="0 0 24 24">
+    <symbol id="i-paper" viewBox="0 0 24 24">
       <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
       <polyline points="14 2 14 8 20 8"/>
       <line x1="8" y1="13" x2="16" y2="13"/>
@@ -95,11 +95,11 @@
       <section id="research">
         <div class="section-heading">
           <h2>Research</h2>
-          <span class="section-tag">Preprint · 2026</span>
+          <span class="section-tag">Under Review · 2026</span>
         </div>
 
         <div class="entry-list">
-          <article class="entry-row featured" id="paper-preprint">
+          <article class="entry-row featured" id="paper-tpds">
             <figure class="entry-media">
               <img
                 src="assets/fig_eval_throughput.png"
@@ -112,16 +112,16 @@
             <div class="entry-body">
               <h3>Exact Replica Scheduling with Batched Replies for Mixture-of-Experts Inference</h3>
               <p class="entry-meta">
-                <span class="venue-tag">Preprint</span>
-                <strong>Zekai Huang</strong> · Mentored by <a href="https://cs.nju.edu.cn/qzz/" target="_blank" rel="noopener noreferrer">Prof. Zhuzhong Qian</a> (<a href="https://dislab.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University DISLAB</a>)
+                <span class="venue-tag">Under Review</span>
+                <strong>Zekai Huang</strong> · Under review at <em>IEEE Transactions on Parallel and Distributed Systems</em> · Mentored by <a href="https://cs.nju.edu.cn/qzz/" target="_blank" rel="noopener noreferrer">Prof. Zhuzhong Qian</a> (<a href="https://dislab.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University DISLAB</a>)
               </p>
               <p class="entry-desc">
                 Proves that with batched worker replies, minimizing average wait time can still delay the slowest worker holding up a synchronous MoE layer by nearly 2x (tight 2 &minus; 1/<em>F</em> and &omega;<sub>0</sub>/2 bounds). Built a two-stage Max-Flow + Min-Cost-Flow scheduler optimizing (<em>T</em>, <em>W</em>, <em>S</em>): across 4,320 replayed states, every mean-optimal plan missed the earliest deadline in 2,396 cases; on 8 school lab CPUs (batch-8), exact scheduling cut P95 latency from 45.3s to 7.8s (greedy stayed faster at smaller caps).
               </p>
               <div class="inline-links">
-                <a data-link-key="arxiv_moe" data-live-label="arXiv">
-                  <svg class="icon-stroke" aria-hidden="true"><use href="#i-arxiv"/></svg>
-                  <span class="link-text">arXiv</span>
+                <a href="papers/moe_scheduling.pdf" target="_blank" rel="noopener noreferrer" data-link-key="paper_moe" data-live-label="PDF">
+                  <svg class="icon-stroke" aria-hidden="true"><use href="#i-paper"/></svg>
+                  <span class="link-text">PDF</span>
                 </a>
                 <span class="slash">/</span>
                 <a data-link-key="repo_scheduler" data-live-label="GitHub">
@@ -138,7 +138,7 @@
   title  = {Exact Replica Scheduling with Batched Replies for Mixture-of-Experts Inference},
   author = {Zekai Huang},
   year   = {2026},
-  note   = {National Yingcai Program Preprint, Jiangsu Tianyi High School \&amp; Nanjing University}
+  note   = {Under review at IEEE Transactions on Parallel and Distributed Systems}
 }</pre>
               </div>
             </div>
@@ -279,10 +279,10 @@
             </figure>
 
             <div class="entry-body">
-              <h3>Raspberry Pi Drone Flight Control System</h3>
-              <p class="entry-meta"><strong>2024–2025</strong> · Raspberry Pi, Embedded C/C++, PID/LQR, EKF</p>
+              <h3>STM32 Quadcopter Flight Control System</h3>
+              <p class="entry-meta"><strong>2024–2025</strong> · STM32, Embedded C/C++, PID/LQR, EKF</p>
               <p class="entry-desc">
-                Hand-soldered a 4-motor quadcopter airframe, power distribution, and flight control boards around a Raspberry Pi. Implemented PID/LQR attitude stabilization, extended Kalman filter sensor fusion, and smooth trajectory tracking in C/C++, then wired and test-flew by remote control.
+                Hand-soldered a 4-motor quadcopter airframe, power distribution, and flight control boards around an STM32 microcontroller. Implemented PID/LQR attitude stabilization, extended Kalman filter sensor fusion, and smooth trajectory tracking in C/C++, then wired and test-flew by remote control.
               </p>
               <div class="inline-links">
                 <a data-link-key="repo_drone" data-live-label="GitHub">
@@ -309,7 +309,7 @@
           </li>
           <li>
             <span class="honor-date">Feb 2026</span>
-            <span class="honor-detail"><strong>USA Computing Olympiad (USACO)</strong> — Gold Division (933/1000 in Silver)</span>
+            <span class="honor-detail"><strong>USA Computing Olympiad (USACO)</strong> — Gold Division (933/1000)</span>
           </li>
           <li>
             <span class="honor-date">Nov 2025</span>
