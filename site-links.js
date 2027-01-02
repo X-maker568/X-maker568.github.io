@@ -8,7 +8,7 @@ window.SITE_LINKS = {
   repo_cluster: "https://github.com/X-maker568/campus-cluster",
   repo_gpt2: "https://github.com/X-maker568/oi-to-gpt2",
   repo_njulab: "",
-  repo_threadpool: "",
+  repo_threadpool: "https://github.com/X-maker568/mit-6.5840-notes",
   repo_drone: ""
 };
 
