@@ -5,7 +5,7 @@ window.SITE_LINKS = {
   github_profile: "https://github.com/X-maker568",
   email: "mailto:hzk090608@outlook.com",
   repo_scheduler: "",
-  repo_cluster: "",
+  repo_cluster: "https://github.com/X-maker568/campus-cluster",
   repo_gpt2: "https://github.com/X-maker568/oi-to-gpt2",
   repo_njulab: "",
   repo_threadpool: "",
